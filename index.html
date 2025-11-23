@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>GUM Feedback Survey</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1 id="title">Glow Up Mind Feedback Survey</h1>
+        <p id="description">Hey there! 💖 We want to make GUM even better for you. Your thoughts = our glow-up ✨</p>
+
+        <form id="survey-form" action="#" method="post">
+            <label id="name-label" for="name">Enter your name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label id="email-label" for="email">Enter your email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+            <label id="number-label" for="number">How old are you?</label>
+            <input type="number" id="number" name="age" min="13" max="100" placeholder="Age (13-100)" required>
+        
+            <label for="dropdown">How long have you been using GUM?</label>
+            <select id="dropdown" name="usage-time">
+                <option value="" disabled selected>Select an option</option>
+                <option value="Just-started-(newbie-here-👋)">Just started (newbie here 👋)</option>
+                <option value="A-few-weeks-🌱">A few weeks 🌱</option>
+                <option value="A-few-months-🌸">A few months 🌸</option>
+                <option value="Over-a-year-🌟">Over a year 🌟</option>
+            </select>
+
+            <fieldset>
+                <legend>How do you feel about GUM?</legend>
+                <label><input type="radio" name="satisfaction" value="🌟-Very-satisfied">🌟 Very satisfied</label>
+                <label><input type="radio" name="satisfaction" value="😄-Satisfied">😄 Satisfied</label>
+                <label><input type="radio" name="satisfaction" value="😐-Neutral">😐 Neutral</label>
+                <label><input type="radio" name="satisfaction" value="🙁 Dissatisfied">🙁 Dissatisfied</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>What features do you like the most? (Select all that apply)</legend>
+                <label><input type="checkbox" name="features" value="🎮-Daily-Challenges-&-Rewards">🎮 Daily Challenges & Rewards</label>
+                <label><input type="checkbox" name="features" value="💭-Mood-Check-In">💭 Mood Check-In</label>
+                <label><input type="checkbox" name="features" value="🌈-Journaling-&-Reflections">🌈 Journaling & Reflections</label>
+                <label><input type="checkbox" name="features" value="🤝-Community-&-Support">🤝 Community & Support</label>
+            </fieldset>
+
+            <label for="comments">Any ideas, comments, or suggestions to help us glow up more? 💡</label>
+            <textarea id="comments" name="comments" rows="5" placeholder="Share your thoughts here..."></textarea>
+
+            <button type="submit" id="submit">Submit Feedback</button>
+        </form>
+    </body>
+</html>
